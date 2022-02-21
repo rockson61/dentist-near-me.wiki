@@ -1,0 +1,4 @@
+Welcome to the dentist-near-me wiki!
+If you have a toothache or a cavity, then you should probably see a dentist. There are a lot of things that can go wrong with your teeth if you don't take care of them. For example, if you don't brush your teeth, then your gums will start to become inflamed. This is bad because it will make it harder to get rid of plaque, which can cause cavities. Also, if you don't floss, then you can develop gum disease. This is also very bad because it will make it hard to get rid of plaque. If you don't keep your teeth clean, then you are also at risk for cavities and other problems. You should always visit a dentist every six months so that they can check on your teeth and give you any necessary treatments.
+
+[Dentist near me](https://dental.cx)
