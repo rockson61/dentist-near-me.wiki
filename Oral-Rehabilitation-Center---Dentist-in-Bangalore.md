@@ -1,4 +1,4 @@
-I am pleased to introduce our new affordable [dental clinic in Bangalore](https://oralrehabilitationcenter.com/)galore. Our dental treatment can provide for all of your dental needs. We offer quality treatments at a much lower price than your local dental surgery. If you have been looking for affordable dental treatment in Bangalore, you are at the right place. Let us show you a great way to take care of your dental problems.
+I am pleased to introduce our new affordable [dental clinic in Bangalore](https://oralrehabilitationcenter.com/). Our dental treatment can provide for all of your dental needs. We offer quality treatments at a much lower price than your local dental surgery. If you have been looking for affordable dental treatment in Bangalore, you are at the right place. Let us show you a great way to take care of your dental problems.
 
 You can schedule an appointment online, or call our office for more information. For any further inquiries, please do not hesitate to call or send us an email.
 
